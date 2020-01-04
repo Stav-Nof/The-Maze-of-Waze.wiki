@@ -9,4 +9,4 @@
 * setLocation(Point3D p)- Change the vertex location
 * Weight- return and change the weight of vertex. 
 * Info- return and change the node parent.
-* Tag- return and change the color of the vertex.
+* Tag- return and change the color of the vertex. (used for some algorithms).

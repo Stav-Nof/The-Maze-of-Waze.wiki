@@ -1,12 +1,20 @@
-This GUI class represents a display of a graph. built with Jframe class.
-The window with components allows you to display, save, and run a graph and his algorithms and present the result.
+### This GUI class represents a display of a graph. built with Jframe class.
+The window use stdDraw library and the components allows you to display, save, run a new graph and his algorithms and present the result.
 
-our GUI built by inherits Jframe class and works like a window with components
-To run the GUI you must create a new object of the Graph_GUI class, you can initialize a new object of our Gui by creating new Empty Gui or by passing an object of Graph_Algo.
-Graph_GUI gui = new Graph_GUI(); Graph_GUI gui = new Graph_GUI(graph_algo);
-You can see our gui Options in the img below, click on Show Graph to see the graph drawing.
 
-The class represents a graphical interface: allows you to display, save, and run a graph
-Agglomerates - and present their results. Note: If the graph changes (outside of this class) its display is updated
+***
+Refresh- If a graph changes in the display itself or in the code outside this class His display is updated at the same time.
+There are two options to refresh in our section.  
+The first from the display window itself. 
+![](file:///C:/Users/user1/Documents/%D7%9C%D7%99%D7%9E%D7%95%D7%93%D7%99%D7%9D%20%D7%90%D7%A8%D7%99%D7%90%D7%9C/%D7%A9%D7%A0%D7%94%20%D7%92/%D7%9E%D7%95%D7%A0%D7%97%D7%94%20%D7%A2%D7%A6%D7%9E%D7%99%D7%9D/%D7%9E%D7%98%D7%9C%D7%94%202/refresh.png)
+And the second when you remove the mouse cursor from the display window and return it, the refresh is performed automatically.
 
-The class Graph_GUI draw the graph and his algorithms by stdDraw library. the stdDraw is a familiar library in java that we have edited some changes and added some function. The class receives a graph and opens a graphical window and draw inside the window the vertices and the edges in the graph. you can also test the algorithms with this graphical window נy clicking on the type of algorithm you want to execute.
+add vertex
+remove vertex
+connect
+TSP 
+save graph
+is connected
+shortest Path distance
+shortest Path
+load graph

@@ -10,6 +10,7 @@ Note: This method runs at O(1) time.
 Note: This method runs at O(1) time.
 * addNode- This method add a new vertices (node) to the graph.  
 Note: This method runs at O(1) time.
+Note_2: if you remove a connect vertex, his edges move as well.
 * connect- This method gets the source, destination and weight vertices of the edge and create new edge. if this edge already exists the function deletes it and create a new edge.  
 Note: This method runs at O(1) time.
 * getV- This method return a pointer to all the nodes (vertices) in the graph.
@@ -19,6 +20,7 @@ Note: This method runs at O(1) time.
 * removeNode- Delete the node (with the given ID) from the graph, and removes all edges which starts or ends at this node.  
 Return the data of the removed node (null if none).  
 Note: This method runs in O(n) time, |V|=n, as all the edges removed.
+Note_2: if you remove a connect vertex, his edges deleted as well.
 * removeEdge- Delete the edge from the graph, return the data of the removed edge (null if none).  
 Note: This method runs at O(1) time.
 * nodeSize- Return the number of vertices (nodes) in the graph.  

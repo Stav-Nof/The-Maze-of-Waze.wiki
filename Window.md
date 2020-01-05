@@ -18,10 +18,10 @@ Note: the vertex is not connected to any other vertex
 **algorithms**
 
  
-* **is connected**-  in order to check if the graph is connected (There is a valid path from every vertex to every other vertex) algorithms--> load graph 
+* **is connected**-  in order to check if the graph is connected (There is a valid path from every vertex to every other vertex). algorithms--> load graph 
 * **shortest Path distance**- in order to check what is the weight of the shortest way between to vertex. algorithms--> shortest Path distance.  
 * **shortest Path**- in order to check what is the shortest way between to vertex. algorithms--> shortest Path.  
-* **TSP**- in order to find the short path which visit each vertex in the targets List  algorithms--> TSP.
+* **TSP**- in order to find the short path which visit each vertex in the targets List.  algorithms--> TSP.
 ![](https://i.ibb.co/mH3rb4G/tsp.png)  
 
 ![](https://i.ibb.co/W5M7hCH/algo.png)
